@@ -1,4 +1,4 @@
 {
- "list": "{\"file\": \"v1.2.0/REMMETT-SEEKER.zip\", \"kind\": \"app\", \"notes\": \"Joining again happens by itself, one code for every match, new window buttons.\", \"sha256\": \"04d12f5548aa8c6dc19c09e3990ec27fc0f45b1412f5261d554ffcb5eef585ef\", \"version\": \"1.2.0\"}",
- "sign": "hTr3S6r+C1nLrALU/d3E5BpBUb4IfsfSDcoz+BY3fGhLf7p+2/sS3QSljxzLt3POak6wYlWWD2AsFzNTza2UCQ=="
+ "list": "{\"file\": \"v1.2.1/REMMETT-SEEKER.zip\", \"kind\": \"app\", \"notes\": \"Safer start when the bots join a friend's match.\", \"sha256\": \"cc6e8c6e30a40234b88acaee6d8871b435556fd473a1a8ed93b882d400855ab5\", \"version\": \"1.2.1\"}",
+ "sign": "1OBZpDjL56BXMStMNG3B1zkxNToPYDOsiTr/qbqjup40Tn5HVWVwmr7NSzz+SD1RpjEZbReT0huHT685todEAw=="
 }
